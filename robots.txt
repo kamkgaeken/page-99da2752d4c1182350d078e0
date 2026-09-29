@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://m.geimqci.cn/sitemap.xml
